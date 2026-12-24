@@ -1,7 +1,10 @@
 ---
 title: Dear Basketball - Kobe
 date: 2026-11-13
+status: printed
 ---
+https://www.youtube.com/watch?v=lUcdx4W8Xes
+
 Dear Basketball,
 
 From the moment  

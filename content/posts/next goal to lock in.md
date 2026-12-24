@@ -30,6 +30,10 @@ date: 2026-11-07
 - Thanh
 - learn IELTS
 
+13/12:
+- all in Thanh 
+- all in IELTS 
+
 28/12: ==🟢Thanh's VOI - First Prize== 
 
 15/01
